@@ -1,0 +1,6 @@
+/_tools/
+/_rendered/
+/_rendered_manifest.json
+/_asset_report.json
+*.pyc
+__pycache__/
