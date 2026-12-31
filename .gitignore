@@ -4,3 +4,10 @@
 /_asset_report.json
 *.pyc
 __pycache__/
+
+# Grok Build app storage for large portfolio images (publish-app uploads this folder).
+/site/__cursor/assets/
+
+# Keep the offline copy in git, but leave bulky media out of the 50 MB publish pack.
+# The preview server maps /_assets/static.wixstatic.com/* onto the assets folder.
+/site/_assets/static.wixstatic.com/

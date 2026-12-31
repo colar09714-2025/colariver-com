@@ -1,0 +1,9 @@
+{
+  "name": "art-portfolio",
+  "private": true,
+  "description": "Static preview of the Cola River portfolio copy",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node -e \"require('fs').accessSync('index.html')\""
+  }
+}

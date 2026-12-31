@@ -1,0 +1,9 @@
+{
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/_assets/static.wixstatic.com/:path*",
+      "destination": "/__cursor/assets/_assets/static.wixstatic.com/:path*"
+    }
+  ]
+}
