@@ -11,3 +11,7 @@ __pycache__/
 # Keep the offline copy in git, but leave bulky media out of the 50 MB publish pack.
 # The preview server maps /_assets/static.wixstatic.com/* onto the assets folder.
 /site/_assets/static.wixstatic.com/
+
+# Source maps are unused at runtime and would push the mobile+desktop pack over the limit.
+*.map
+/_mobile_copy_report.txt

@@ -1,0 +1,1725 @@
+#c65q{width:auto;min-height:200px;}#pageBackground_c65q{--bg-position:absolute;--fill-layer-background-overlay-color:transparent;--fill-layer-background-overlay-position:absolute;--bg-overlay-color:rgb(var(--color_11));--bg-gradient:none;}#comp-lgub7yv6{--bg-overlay-color:transparent;--bg-gradient:none;min-width:320px;}.comp-k93pu4c4 {
+				--wix-direction: ltr;
+--layoutStyle: 2;
+--showInfoAction: 1;
+--videoListVisibility: 3;
+--mobileChannelLayout: 3;
+--channelLayout: 2;
+--mainItemType: 2;
+--mainItemOverlayOpacity: 40;
+--expandedTheme: 1;
+--videoInfoPosition: 1;
+--mainItemTitlePosition: 1;
+--settingsVersion: 4;
+--playType: 1;
+--compactShowVideoListType: 1;
+--mainActionStyleType: 1;
+--videosInRow: 3;
+--showMediaType: 2;
+--numberOfRows: 1;
+--containerMargins: 0;
+--loadMoreButtonType: 1;
+--navigationArrowsBehavior: 0;
+--navigationArrowsPosition: 1;
+--previewType: 0;
+--showExpandedVideoListInfo: 1;
+--sliderHeight: 572;
+--textAlignment: 1;
+--thumbnailButtonsBehavior: 0;
+--thumbnailOverlayOpacity: 40;
+--thumbnailSpacing: 0;
+--videoEndOption: 1;
+--compactMenuBackgroundColor: 20,20,20;
+--compactMenuBackgroundColor-rgb: 20,20,20;
+--compactMenuBackgroundColor-opacity: 1;
+--mobileButtonsBackgroundColor: 128,227,255;
+--mobileButtonsBackgroundColor-rgb: 128,227,255;
+--mobileButtonsBackgroundColor-opacity: 1;
+--mobileButtonsTextColor: 20,20,20;
+--mobileButtonsTextColor-rgb: 20,20,20;
+--mobileButtonsTextColor-opacity: 1;
+--mobileMenuBackgroundColor: 255,255,255;
+--mobileMenuBackgroundColor-rgb: 255,255,255;
+--mobileMenuBackgroundColor-opacity: 1;
+--mobileMenuTextColor: 20,20,20;
+--mobileMenuTextColor-rgb: 20,20,20;
+--mobileMenuTextColor-opacity: 1;
+--backgroundColor: 20,20,20;
+--backgroundColor-rgb: 20,20,20;
+--backgroundColor-opacity: 1;
+--textColor: 255,255,255;
+--textColor-rgb: 255,255,255;
+--textColor-opacity: 1;
+--mainButtonColor: 128,227,255;
+--mainButtonColor-rgb: 128,227,255;
+--mainButtonColor-opacity: 1;
+--buttonsAndLinksColor: 128,227,255;
+--buttonsAndLinksColor-rgb: 128,227,255;
+--buttonsAndLinksColor-opacity: 1;
+--compactMenuActionsColor: 128,227,255;
+--compactMenuActionsColor-rgb: 128,227,255;
+--compactMenuActionsColor-opacity: 1;
+--mainButtonTextColor: 20,20,20;
+--mainButtonTextColor-rgb: 20,20,20;
+--mainButtonTextColor-opacity: 1;
+--thumbnailButtonsColor: 20,20,20;
+--thumbnailButtonsColor-rgb: 20,20,20;
+--thumbnailButtonsColor-opacity: 1;
+--dividersAndArrowsColor: 110,109,109;
+--dividersAndArrowsColor-rgb: 110,109,109;
+--dividersAndArrowsColor-opacity: 1;
+--emptyPlayIconEditor: 153,153,153;
+--emptyPlayIconEditor-rgb: 153,153,153;
+--emptyPlayIconEditor-opacity: 1;
+--emptyPlayIconSite: 20,20,20;
+--emptyPlayIconSite-rgb: 20,20,20;
+--emptyPlayIconSite-opacity: 1;
+--emptyPlayerBgEditor: 51,51,51;
+--emptyPlayerBgEditor-rgb: 51,51,51;
+--emptyPlayerBgEditor-opacity: 1;
+--emptyPlayerBgSite: 51,51,51;
+--emptyPlayerBgSite-rgb: 51,51,51;
+--emptyPlayerBgSite-opacity: 1;
+--thumbnailOverlayColor: 0,0,0,0.4;
+--thumbnailOverlayColor-rgb: 0,0,0;
+--thumbnailOverlayColor-opacity: 0.4;
+--titleFont: normal normal normal 58px/72px avenir-lt-w01_35-light1475496,sans-serif;
+--titleFont-style: normal;
+--titleFont-variant: normal;
+--titleFont-weight: normal;
+--titleFont-size: 58px;
+--titleFont-line-height: 72px;
+--titleFont-family: avenir-lt-w01_35-light1475496,sans-serif;
+--titleFont-text-decoration: none;
+--videoInfoFont: normal normal normal 18px/22px proxima-n-w01-reg,sans-serif;
+--videoInfoFont-style: normal;
+--videoInfoFont-variant: normal;
+--videoInfoFont-weight: normal;
+--videoInfoFont-size: 18px;
+--videoInfoFont-line-height: 22px;
+--videoInfoFont-family: proxima-n-w01-reg,sans-serif;
+--videoInfoFont-text-decoration: none;
+--textFont: normal normal normal 15px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--textFont-style: normal;
+--textFont-variant: normal;
+--textFont-weight: normal;
+--textFont-size: 15px;
+--textFont-line-height: 1.4em;
+--textFont-family: avenir-lt-w01_35-light1475496,sans-serif;
+--textFont-text-decoration: none;
+				--wix-color-1: 20,20,20;
+--wix-color-2: 51,51,51;
+--wix-color-3: 110,109,109;
+--wix-color-4: 153,153,153;
+--wix-color-5: 255,255,255;
+--wix-color-6: 32,57,64;
+--wix-color-7: 64,114,128;
+--wix-color-8: 128,227,255;
+--wix-color-9: 185,236,250;
+--wix-color-10: 192,241,255;
+--wix-color-11: 78,1,33;
+--wix-color-12: 156,3,66;
+--wix-color-13: 234,4,100;
+--wix-color-14: 241,123,172;
+--wix-color-15: 248,167,200;
+--wix-color-16: 60,7,71;
+--wix-color-17: 100,59,108;
+--wix-color-18: 137,101,144;
+--wix-color-19: 174,140,181;
+--wix-color-20: 211,178,218;
+--wix-color-21: 51,40,29;
+--wix-color-22: 102,80,59;
+--wix-color-23: 153,120,88;
+--wix-color-24: 187,167,147;
+--wix-color-25: 220,205,190;
+--wix-color-26: 20,20,20;
+--wix-color-27: 255,255,255;
+--wix-color-28: 51,51,51;
+--wix-color-29: 110,109,109;
+--wix-color-30: 153,153,153;
+--wix-color-31: 128,227,255;
+--wix-color-32: 220,205,190;
+--wix-color-33: 64,114,128;
+--wix-color-34: 187,167,147;
+--wix-color-35: 128,227,255;
+--wix-color-36: 255,255,255;
+--wix-color-37: 153,153,153;
+--wix-color-38: 128,227,255;
+--wix-color-39: 128,227,255;
+--wix-color-40: 20,20,20;
+--wix-color-41: 20,20,20;
+--wix-color-42: 128,227,255;
+--wix-color-43: 128,227,255;
+--wix-color-44: 110,109,109;
+--wix-color-45: 110,109,109;
+--wix-color-46: 20,20,20;
+--wix-color-47: 20,20,20;
+--wix-color-48: 128,227,255;
+--wix-color-49: 128,227,255;
+--wix-color-50: 128,227,255;
+--wix-color-51: 128,227,255;
+--wix-color-52: 20,20,20;
+--wix-color-53: 20,20,20;
+--wix-color-54: 110,109,109;
+--wix-color-55: 110,109,109;
+--wix-font-Title: normal normal normal 30px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-style: normal;
+--wix-font-Title-variant: normal;
+--wix-font-Title-weight: normal;
+--wix-font-Title-size: 30px;
+--wix-font-Title-line-height: 1.4em;
+--wix-font-Title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-text-decoration: none;
+--wix-font-Menu: normal normal normal 14px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-style: normal;
+--wix-font-Menu-variant: normal;
+--wix-font-Menu-weight: normal;
+--wix-font-Menu-size: 14px;
+--wix-font-Menu-line-height: 1.1em;
+--wix-font-Menu-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-text-decoration: none;
+--wix-font-Page-title: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-style: normal;
+--wix-font-Page-title-variant: normal;
+--wix-font-Page-title-weight: normal;
+--wix-font-Page-title-size: 24px;
+--wix-font-Page-title-line-height: 1.4em;
+--wix-font-Page-title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-text-decoration: none;
+--wix-font-Heading-XL: normal normal normal 60px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-style: normal;
+--wix-font-Heading-XL-variant: normal;
+--wix-font-Heading-XL-weight: normal;
+--wix-font-Heading-XL-size: 60px;
+--wix-font-Heading-XL-line-height: 1.1em;
+--wix-font-Heading-XL-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-text-decoration: none;
+--wix-font-Heading-L: normal normal normal 40px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-style: normal;
+--wix-font-Heading-L-variant: normal;
+--wix-font-Heading-L-weight: normal;
+--wix-font-Heading-L-size: 40px;
+--wix-font-Heading-L-line-height: 1.3em;
+--wix-font-Heading-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-text-decoration: none;
+--wix-font-Heading-M: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-style: normal;
+--wix-font-Heading-M-variant: normal;
+--wix-font-Heading-M-weight: normal;
+--wix-font-Heading-M-size: 24px;
+--wix-font-Heading-M-line-height: 1.4em;
+--wix-font-Heading-M-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-text-decoration: none;
+--wix-font-Heading-S: normal normal normal 17px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-style: normal;
+--wix-font-Heading-S-variant: normal;
+--wix-font-Heading-S-weight: normal;
+--wix-font-Heading-S-size: 17px;
+--wix-font-Heading-S-line-height: 1.4em;
+--wix-font-Heading-S-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-text-decoration: none;
+--wix-font-Body-L: normal normal normal 16px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-style: normal;
+--wix-font-Body-L-variant: normal;
+--wix-font-Body-L-weight: normal;
+--wix-font-Body-L-size: 16px;
+--wix-font-Body-L-line-height: 1.3em;
+--wix-font-Body-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-text-decoration: none;
+--wix-font-Body-M: normal normal normal 15px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-style: normal;
+--wix-font-Body-M-variant: normal;
+--wix-font-Body-M-weight: normal;
+--wix-font-Body-M-size: 15px;
+--wix-font-Body-M-line-height: 1.4em;
+--wix-font-Body-M-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-text-decoration: none;
+--wix-font-Body-S: normal normal normal 13px/1.4em proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-style: normal;
+--wix-font-Body-S-variant: normal;
+--wix-font-Body-S-weight: normal;
+--wix-font-Body-S-size: 13px;
+--wix-font-Body-S-line-height: 1.4em;
+--wix-font-Body-S-family: proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-text-decoration: none;
+--wix-font-Body-XS: normal normal bold 10px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-style: normal;
+--wix-font-Body-XS-variant: normal;
+--wix-font-Body-XS-weight: bold;
+--wix-font-Body-XS-size: 10px;
+--wix-font-Body-XS-line-height: 1.3em;
+--wix-font-Body-XS-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-text-decoration: none;
+--wix-font-LIGHT: normal normal normal 12px/1.4em HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-style: normal;
+--wix-font-LIGHT-variant: normal;
+--wix-font-LIGHT-weight: normal;
+--wix-font-LIGHT-size: 12px;
+--wix-font-LIGHT-line-height: 1.4em;
+--wix-font-LIGHT-family: HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-text-decoration: none;
+--wix-font-MEDIUM: normal normal normal 12px/1.4em HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-style: normal;
+--wix-font-MEDIUM-variant: normal;
+--wix-font-MEDIUM-weight: normal;
+--wix-font-MEDIUM-size: 12px;
+--wix-font-MEDIUM-line-height: 1.4em;
+--wix-font-MEDIUM-family: HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-text-decoration: none;
+--wix-font-STRONG: normal normal normal 12px/1.4em HelveticaNeueW01-65Medi;
+--wix-font-STRONG-style: normal;
+--wix-font-STRONG-variant: normal;
+--wix-font-STRONG-weight: normal;
+--wix-font-STRONG-size: 12px;
+--wix-font-STRONG-line-height: 1.4em;
+--wix-font-STRONG-family: HelveticaNeueW01-65Medi;
+--wix-font-STRONG-text-decoration: none;
+		}
+.comp-k93pu4c4 .s__42BCPU.osynCG9--forceBWTheme{--wut-main-cta-color:black}
+
+
+
+.comp-k93pu4c4 .sENhISG .seVz_Sa{padding:20px}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::before{box-shadow:5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::after{box-shadow:5px -5px 0 5px #141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::before{box-shadow:-5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::after{box-shadow:-5px 5px 0 5px #141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::before{box-shadow:-5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::after{box-shadow:-5px -5px 0 5px #141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::before{box-shadow:5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::after{box-shadow:5px 5px 0 5px #141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired .seVz_Sa,.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .seVz_Sa{padding:20px;background-color:#141414;border-color:rgba(255, 255, 255, 0.4);border-radius:0}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=right] .sJKK8v6,.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6{border-right-color:#141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=left] .sJKK8v6,.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6{border-left-color:#141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=bottom] .sJKK8v6,.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6{border-bottom-color:#141414}
+
+
+
+.comp-k93pu4c4 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=top] .sJKK8v6,.comp-k93pu4c4 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6{border-top-color:#141414}
+
+
+
+.comp-k93pu4c4 .Sxxmni{background-color:#999999}
+
+
+
+.comp-k93pu4c4 .vuYpTR{font:normal normal normal 58px/72px avenir-lt-w01_35-light1475496,sans-serif;color:#141414}
+
+
+
+.comp-mlc6znes {
+				--wix-direction: ltr;
+--layoutStyle: 1;
+--numberOfRows: 3;
+--sliderHeight: 572;
+--previewType: 0;
+--videoListVisibility: 1;
+--thumbnailSpacing: 30;
+--mobileChannelLayout: 3;
+--textAlignment: 2;
+--compactShowVideoListType: 1;
+--mainItemTitlePosition: 1;
+--expandedTheme: 1;
+--channelLayout: 4;
+--mainItemOverlayOpacity: 35;
+--showMediaType: 2;
+--containerMargins: 80;
+--loadMoreButtonType: 1;
+--thumbnailButtonsBehavior: 0;
+--mainActionStyleType: 1;
+--videoInfoPosition: 1;
+--navigationArrowsPosition: 1;
+--playType: 2;
+--settingsVersion: 4;
+--navigationArrowsBehavior: 0;
+--showInfoAction: 1;
+--videosInRow: 3;
+--mainItemType: 2;
+--showExpandedVideoListInfo: 1;
+--thumbnailOverlayOpacity: 40;
+--videoEndOption: 1;
+--buttonsAndLinksColor: 128,227,255;
+--buttonsAndLinksColor-rgb: 128,227,255;
+--buttonsAndLinksColor-opacity: 1;
+--backgroundColor: 20,20,20;
+--backgroundColor-rgb: 20,20,20;
+--backgroundColor-opacity: 1;
+--mobileButtonsBackgroundColor: 128,227,255;
+--mobileButtonsBackgroundColor-rgb: 128,227,255;
+--mobileButtonsBackgroundColor-opacity: 1;
+--textColor: 255,255,255;
+--textColor-rgb: 255,255,255;
+--textColor-opacity: 1;
+--mainButtonTextColor: 20,20,20;
+--mainButtonTextColor-rgb: 20,20,20;
+--mainButtonTextColor-opacity: 1;
+--thumbnailButtonsColor: 255,255,255;
+--thumbnailButtonsColor-rgb: 255,255,255;
+--thumbnailButtonsColor-opacity: 1;
+--mobileMenuBackgroundColor: 255,255,255;
+--mobileMenuBackgroundColor-rgb: 255,255,255;
+--mobileMenuBackgroundColor-opacity: 1;
+--compactMenuBackgroundColor: 20,20,20;
+--compactMenuBackgroundColor-rgb: 20,20,20;
+--compactMenuBackgroundColor-opacity: 1;
+--mobileMenuTextColor: 20,20,20;
+--mobileMenuTextColor-rgb: 20,20,20;
+--mobileMenuTextColor-opacity: 1;
+--mobileButtonsTextColor: 20,20,20;
+--mobileButtonsTextColor-rgb: 20,20,20;
+--mobileButtonsTextColor-opacity: 1;
+--mainButtonColor: 128,227,255;
+--mainButtonColor-rgb: 128,227,255;
+--mainButtonColor-opacity: 1;
+--thumbnailOverlayColor: 0,0,0,0.4;
+--thumbnailOverlayColor-rgb: 0,0,0;
+--thumbnailOverlayColor-opacity: 0.4;
+--dividersAndArrowsColor: 110,109,109;
+--dividersAndArrowsColor-rgb: 110,109,109;
+--dividersAndArrowsColor-opacity: 1;
+--emptyPlayIconEditor: 153,153,153;
+--emptyPlayIconEditor-rgb: 153,153,153;
+--emptyPlayIconEditor-opacity: 1;
+--emptyPlayIconSite: 20,20,20;
+--emptyPlayIconSite-rgb: 20,20,20;
+--emptyPlayIconSite-opacity: 1;
+--emptyPlayerBgEditor: 51,51,51;
+--emptyPlayerBgEditor-rgb: 51,51,51;
+--emptyPlayerBgEditor-opacity: 1;
+--emptyPlayerBgSite: 51,51,51;
+--emptyPlayerBgSite-rgb: 51,51,51;
+--emptyPlayerBgSite-opacity: 1;
+--compactMenuActionsColor: 20,20,20;
+--compactMenuActionsColor-rgb: 20,20,20;
+--compactMenuActionsColor-opacity: 1;
+--videoInfoFont: normal normal normal 24px/30px avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-style: normal;
+--videoInfoFont-variant: normal;
+--videoInfoFont-weight: normal;
+--videoInfoFont-size: 24px;
+--videoInfoFont-line-height: 30px;
+--videoInfoFont-family: avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-text-decoration: none;
+--textFont: normal normal normal 14px/17px futura-lt-w01-book,sans-serif;
+--textFont-style: normal;
+--textFont-variant: normal;
+--textFont-weight: normal;
+--textFont-size: 14px;
+--textFont-line-height: 17px;
+--textFont-family: futura-lt-w01-book,sans-serif;
+--textFont-text-decoration: none;
+--titleFont: normal normal bold 18px/22px futura-lt-w01-book,sans-serif;
+--titleFont-style: normal;
+--titleFont-variant: normal;
+--titleFont-weight: bold;
+--titleFont-size: 18px;
+--titleFont-line-height: 22px;
+--titleFont-family: futura-lt-w01-book,sans-serif;
+--titleFont-text-decoration: none;
+				--wix-color-1: 20,20,20;
+--wix-color-2: 51,51,51;
+--wix-color-3: 110,109,109;
+--wix-color-4: 153,153,153;
+--wix-color-5: 255,255,255;
+--wix-color-6: 32,57,64;
+--wix-color-7: 64,114,128;
+--wix-color-8: 128,227,255;
+--wix-color-9: 185,236,250;
+--wix-color-10: 192,241,255;
+--wix-color-11: 78,1,33;
+--wix-color-12: 156,3,66;
+--wix-color-13: 234,4,100;
+--wix-color-14: 241,123,172;
+--wix-color-15: 248,167,200;
+--wix-color-16: 60,7,71;
+--wix-color-17: 100,59,108;
+--wix-color-18: 137,101,144;
+--wix-color-19: 174,140,181;
+--wix-color-20: 211,178,218;
+--wix-color-21: 51,40,29;
+--wix-color-22: 102,80,59;
+--wix-color-23: 153,120,88;
+--wix-color-24: 187,167,147;
+--wix-color-25: 220,205,190;
+--wix-color-26: 20,20,20;
+--wix-color-27: 255,255,255;
+--wix-color-28: 51,51,51;
+--wix-color-29: 110,109,109;
+--wix-color-30: 153,153,153;
+--wix-color-31: 128,227,255;
+--wix-color-32: 220,205,190;
+--wix-color-33: 64,114,128;
+--wix-color-34: 187,167,147;
+--wix-color-35: 128,227,255;
+--wix-color-36: 255,255,255;
+--wix-color-37: 153,153,153;
+--wix-color-38: 128,227,255;
+--wix-color-39: 128,227,255;
+--wix-color-40: 20,20,20;
+--wix-color-41: 20,20,20;
+--wix-color-42: 128,227,255;
+--wix-color-43: 128,227,255;
+--wix-color-44: 110,109,109;
+--wix-color-45: 110,109,109;
+--wix-color-46: 20,20,20;
+--wix-color-47: 20,20,20;
+--wix-color-48: 128,227,255;
+--wix-color-49: 128,227,255;
+--wix-color-50: 128,227,255;
+--wix-color-51: 128,227,255;
+--wix-color-52: 20,20,20;
+--wix-color-53: 20,20,20;
+--wix-color-54: 110,109,109;
+--wix-color-55: 110,109,109;
+--wix-font-Title: normal normal normal 30px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-style: normal;
+--wix-font-Title-variant: normal;
+--wix-font-Title-weight: normal;
+--wix-font-Title-size: 30px;
+--wix-font-Title-line-height: 1.4em;
+--wix-font-Title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-text-decoration: none;
+--wix-font-Menu: normal normal normal 14px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-style: normal;
+--wix-font-Menu-variant: normal;
+--wix-font-Menu-weight: normal;
+--wix-font-Menu-size: 14px;
+--wix-font-Menu-line-height: 1.1em;
+--wix-font-Menu-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-text-decoration: none;
+--wix-font-Page-title: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-style: normal;
+--wix-font-Page-title-variant: normal;
+--wix-font-Page-title-weight: normal;
+--wix-font-Page-title-size: 24px;
+--wix-font-Page-title-line-height: 1.4em;
+--wix-font-Page-title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-text-decoration: none;
+--wix-font-Heading-XL: normal normal normal 60px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-style: normal;
+--wix-font-Heading-XL-variant: normal;
+--wix-font-Heading-XL-weight: normal;
+--wix-font-Heading-XL-size: 60px;
+--wix-font-Heading-XL-line-height: 1.1em;
+--wix-font-Heading-XL-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-text-decoration: none;
+--wix-font-Heading-L: normal normal normal 40px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-style: normal;
+--wix-font-Heading-L-variant: normal;
+--wix-font-Heading-L-weight: normal;
+--wix-font-Heading-L-size: 40px;
+--wix-font-Heading-L-line-height: 1.3em;
+--wix-font-Heading-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-text-decoration: none;
+--wix-font-Heading-M: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-style: normal;
+--wix-font-Heading-M-variant: normal;
+--wix-font-Heading-M-weight: normal;
+--wix-font-Heading-M-size: 24px;
+--wix-font-Heading-M-line-height: 1.4em;
+--wix-font-Heading-M-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-text-decoration: none;
+--wix-font-Heading-S: normal normal normal 17px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-style: normal;
+--wix-font-Heading-S-variant: normal;
+--wix-font-Heading-S-weight: normal;
+--wix-font-Heading-S-size: 17px;
+--wix-font-Heading-S-line-height: 1.4em;
+--wix-font-Heading-S-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-text-decoration: none;
+--wix-font-Body-L: normal normal normal 16px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-style: normal;
+--wix-font-Body-L-variant: normal;
+--wix-font-Body-L-weight: normal;
+--wix-font-Body-L-size: 16px;
+--wix-font-Body-L-line-height: 1.3em;
+--wix-font-Body-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-text-decoration: none;
+--wix-font-Body-M: normal normal normal 15px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-style: normal;
+--wix-font-Body-M-variant: normal;
+--wix-font-Body-M-weight: normal;
+--wix-font-Body-M-size: 15px;
+--wix-font-Body-M-line-height: 1.4em;
+--wix-font-Body-M-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-text-decoration: none;
+--wix-font-Body-S: normal normal normal 13px/1.4em proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-style: normal;
+--wix-font-Body-S-variant: normal;
+--wix-font-Body-S-weight: normal;
+--wix-font-Body-S-size: 13px;
+--wix-font-Body-S-line-height: 1.4em;
+--wix-font-Body-S-family: proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-text-decoration: none;
+--wix-font-Body-XS: normal normal bold 10px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-style: normal;
+--wix-font-Body-XS-variant: normal;
+--wix-font-Body-XS-weight: bold;
+--wix-font-Body-XS-size: 10px;
+--wix-font-Body-XS-line-height: 1.3em;
+--wix-font-Body-XS-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-text-decoration: none;
+--wix-font-LIGHT: normal normal normal 12px/1.4em HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-style: normal;
+--wix-font-LIGHT-variant: normal;
+--wix-font-LIGHT-weight: normal;
+--wix-font-LIGHT-size: 12px;
+--wix-font-LIGHT-line-height: 1.4em;
+--wix-font-LIGHT-family: HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-text-decoration: none;
+--wix-font-MEDIUM: normal normal normal 12px/1.4em HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-style: normal;
+--wix-font-MEDIUM-variant: normal;
+--wix-font-MEDIUM-weight: normal;
+--wix-font-MEDIUM-size: 12px;
+--wix-font-MEDIUM-line-height: 1.4em;
+--wix-font-MEDIUM-family: HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-text-decoration: none;
+--wix-font-STRONG: normal normal normal 12px/1.4em HelveticaNeueW01-65Medi;
+--wix-font-STRONG-style: normal;
+--wix-font-STRONG-variant: normal;
+--wix-font-STRONG-weight: normal;
+--wix-font-STRONG-size: 12px;
+--wix-font-STRONG-line-height: 1.4em;
+--wix-font-STRONG-family: HelveticaNeueW01-65Medi;
+--wix-font-STRONG-text-decoration: none;
+		}
+.comp-mlc6znes .s__42BCPU.osynCG9--forceBWTheme{--wut-main-cta-color:black}
+
+
+
+.comp-mlc6znes .sENhISG .seVz_Sa{padding:20px}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::before{box-shadow:5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::after{box-shadow:5px -5px 0 5px #141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::before{box-shadow:-5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::after{box-shadow:-5px 5px 0 5px #141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::before{box-shadow:-5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::after{box-shadow:-5px -5px 0 5px #141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::before{box-shadow:5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::after{box-shadow:5px 5px 0 5px #141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired .seVz_Sa,.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .seVz_Sa{padding:20px;background-color:#141414;border-color:rgba(255, 255, 255, 0.4);border-radius:0}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=right] .sJKK8v6,.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6{border-right-color:#141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=left] .sJKK8v6,.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6{border-left-color:#141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=bottom] .sJKK8v6,.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6{border-bottom-color:#141414}
+
+
+
+.comp-mlc6znes .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=top] .sJKK8v6,.comp-mlc6znes .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6{border-top-color:#141414}
+
+
+
+.comp-mlc6znes .Sxxmni{background-color:#999999}
+
+
+
+.comp-mlc6znes .vuYpTR{font:normal normal bold 18px/22px futura-lt-w01-book,sans-serif;color:#141414}
+
+
+
+.comp-mlc7003d1 {
+				--wix-direction: ltr;
+--layoutStyle: 1;
+--numberOfRows: 3;
+--sliderHeight: 572;
+--previewType: 0;
+--videoListVisibility: 1;
+--thumbnailSpacing: 30;
+--mobileChannelLayout: 3;
+--textAlignment: 2;
+--compactShowVideoListType: 1;
+--mainItemTitlePosition: 1;
+--expandedTheme: 1;
+--channelLayout: 4;
+--mainItemOverlayOpacity: 35;
+--showMediaType: 2;
+--containerMargins: 80;
+--loadMoreButtonType: 1;
+--thumbnailButtonsBehavior: 0;
+--mainActionStyleType: 1;
+--videoInfoPosition: 1;
+--navigationArrowsPosition: 1;
+--playType: 2;
+--settingsVersion: 4;
+--navigationArrowsBehavior: 0;
+--showInfoAction: 1;
+--videosInRow: 3;
+--mainItemType: 2;
+--showExpandedVideoListInfo: 1;
+--thumbnailOverlayOpacity: 40;
+--videoEndOption: 1;
+--buttonsAndLinksColor: 128,227,255;
+--buttonsAndLinksColor-rgb: 128,227,255;
+--buttonsAndLinksColor-opacity: 1;
+--backgroundColor: 20,20,20;
+--backgroundColor-rgb: 20,20,20;
+--backgroundColor-opacity: 1;
+--mobileButtonsBackgroundColor: 128,227,255;
+--mobileButtonsBackgroundColor-rgb: 128,227,255;
+--mobileButtonsBackgroundColor-opacity: 1;
+--textColor: 255,255,255;
+--textColor-rgb: 255,255,255;
+--textColor-opacity: 1;
+--mainButtonTextColor: 20,20,20;
+--mainButtonTextColor-rgb: 20,20,20;
+--mainButtonTextColor-opacity: 1;
+--thumbnailButtonsColor: 255,255,255;
+--thumbnailButtonsColor-rgb: 255,255,255;
+--thumbnailButtonsColor-opacity: 1;
+--mobileMenuBackgroundColor: 255,255,255;
+--mobileMenuBackgroundColor-rgb: 255,255,255;
+--mobileMenuBackgroundColor-opacity: 1;
+--compactMenuBackgroundColor: 20,20,20;
+--compactMenuBackgroundColor-rgb: 20,20,20;
+--compactMenuBackgroundColor-opacity: 1;
+--mobileMenuTextColor: 20,20,20;
+--mobileMenuTextColor-rgb: 20,20,20;
+--mobileMenuTextColor-opacity: 1;
+--mobileButtonsTextColor: 20,20,20;
+--mobileButtonsTextColor-rgb: 20,20,20;
+--mobileButtonsTextColor-opacity: 1;
+--mainButtonColor: 128,227,255;
+--mainButtonColor-rgb: 128,227,255;
+--mainButtonColor-opacity: 1;
+--thumbnailOverlayColor: 0,0,0,0.4;
+--thumbnailOverlayColor-rgb: 0,0,0;
+--thumbnailOverlayColor-opacity: 0.4;
+--dividersAndArrowsColor: 110,109,109;
+--dividersAndArrowsColor-rgb: 110,109,109;
+--dividersAndArrowsColor-opacity: 1;
+--emptyPlayIconEditor: 153,153,153;
+--emptyPlayIconEditor-rgb: 153,153,153;
+--emptyPlayIconEditor-opacity: 1;
+--emptyPlayIconSite: 20,20,20;
+--emptyPlayIconSite-rgb: 20,20,20;
+--emptyPlayIconSite-opacity: 1;
+--emptyPlayerBgEditor: 51,51,51;
+--emptyPlayerBgEditor-rgb: 51,51,51;
+--emptyPlayerBgEditor-opacity: 1;
+--emptyPlayerBgSite: 51,51,51;
+--emptyPlayerBgSite-rgb: 51,51,51;
+--emptyPlayerBgSite-opacity: 1;
+--compactMenuActionsColor: 20,20,20;
+--compactMenuActionsColor-rgb: 20,20,20;
+--compactMenuActionsColor-opacity: 1;
+--videoInfoFont: normal normal normal 24px/30px avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-style: normal;
+--videoInfoFont-variant: normal;
+--videoInfoFont-weight: normal;
+--videoInfoFont-size: 24px;
+--videoInfoFont-line-height: 30px;
+--videoInfoFont-family: avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-text-decoration: none;
+--textFont: normal normal normal 14px/17px futura-lt-w01-book,sans-serif;
+--textFont-style: normal;
+--textFont-variant: normal;
+--textFont-weight: normal;
+--textFont-size: 14px;
+--textFont-line-height: 17px;
+--textFont-family: futura-lt-w01-book,sans-serif;
+--textFont-text-decoration: none;
+--titleFont: normal normal bold 18px/22px futura-lt-w01-book,sans-serif;
+--titleFont-style: normal;
+--titleFont-variant: normal;
+--titleFont-weight: bold;
+--titleFont-size: 18px;
+--titleFont-line-height: 22px;
+--titleFont-family: futura-lt-w01-book,sans-serif;
+--titleFont-text-decoration: none;
+				--wix-color-1: 20,20,20;
+--wix-color-2: 51,51,51;
+--wix-color-3: 110,109,109;
+--wix-color-4: 153,153,153;
+--wix-color-5: 255,255,255;
+--wix-color-6: 32,57,64;
+--wix-color-7: 64,114,128;
+--wix-color-8: 128,227,255;
+--wix-color-9: 185,236,250;
+--wix-color-10: 192,241,255;
+--wix-color-11: 78,1,33;
+--wix-color-12: 156,3,66;
+--wix-color-13: 234,4,100;
+--wix-color-14: 241,123,172;
+--wix-color-15: 248,167,200;
+--wix-color-16: 60,7,71;
+--wix-color-17: 100,59,108;
+--wix-color-18: 137,101,144;
+--wix-color-19: 174,140,181;
+--wix-color-20: 211,178,218;
+--wix-color-21: 51,40,29;
+--wix-color-22: 102,80,59;
+--wix-color-23: 153,120,88;
+--wix-color-24: 187,167,147;
+--wix-color-25: 220,205,190;
+--wix-color-26: 20,20,20;
+--wix-color-27: 255,255,255;
+--wix-color-28: 51,51,51;
+--wix-color-29: 110,109,109;
+--wix-color-30: 153,153,153;
+--wix-color-31: 128,227,255;
+--wix-color-32: 220,205,190;
+--wix-color-33: 64,114,128;
+--wix-color-34: 187,167,147;
+--wix-color-35: 128,227,255;
+--wix-color-36: 255,255,255;
+--wix-color-37: 153,153,153;
+--wix-color-38: 128,227,255;
+--wix-color-39: 128,227,255;
+--wix-color-40: 20,20,20;
+--wix-color-41: 20,20,20;
+--wix-color-42: 128,227,255;
+--wix-color-43: 128,227,255;
+--wix-color-44: 110,109,109;
+--wix-color-45: 110,109,109;
+--wix-color-46: 20,20,20;
+--wix-color-47: 20,20,20;
+--wix-color-48: 128,227,255;
+--wix-color-49: 128,227,255;
+--wix-color-50: 128,227,255;
+--wix-color-51: 128,227,255;
+--wix-color-52: 20,20,20;
+--wix-color-53: 20,20,20;
+--wix-color-54: 110,109,109;
+--wix-color-55: 110,109,109;
+--wix-font-Title: normal normal normal 30px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-style: normal;
+--wix-font-Title-variant: normal;
+--wix-font-Title-weight: normal;
+--wix-font-Title-size: 30px;
+--wix-font-Title-line-height: 1.4em;
+--wix-font-Title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-text-decoration: none;
+--wix-font-Menu: normal normal normal 14px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-style: normal;
+--wix-font-Menu-variant: normal;
+--wix-font-Menu-weight: normal;
+--wix-font-Menu-size: 14px;
+--wix-font-Menu-line-height: 1.1em;
+--wix-font-Menu-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-text-decoration: none;
+--wix-font-Page-title: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-style: normal;
+--wix-font-Page-title-variant: normal;
+--wix-font-Page-title-weight: normal;
+--wix-font-Page-title-size: 24px;
+--wix-font-Page-title-line-height: 1.4em;
+--wix-font-Page-title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-text-decoration: none;
+--wix-font-Heading-XL: normal normal normal 60px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-style: normal;
+--wix-font-Heading-XL-variant: normal;
+--wix-font-Heading-XL-weight: normal;
+--wix-font-Heading-XL-size: 60px;
+--wix-font-Heading-XL-line-height: 1.1em;
+--wix-font-Heading-XL-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-text-decoration: none;
+--wix-font-Heading-L: normal normal normal 40px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-style: normal;
+--wix-font-Heading-L-variant: normal;
+--wix-font-Heading-L-weight: normal;
+--wix-font-Heading-L-size: 40px;
+--wix-font-Heading-L-line-height: 1.3em;
+--wix-font-Heading-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-text-decoration: none;
+--wix-font-Heading-M: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-style: normal;
+--wix-font-Heading-M-variant: normal;
+--wix-font-Heading-M-weight: normal;
+--wix-font-Heading-M-size: 24px;
+--wix-font-Heading-M-line-height: 1.4em;
+--wix-font-Heading-M-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-text-decoration: none;
+--wix-font-Heading-S: normal normal normal 17px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-style: normal;
+--wix-font-Heading-S-variant: normal;
+--wix-font-Heading-S-weight: normal;
+--wix-font-Heading-S-size: 17px;
+--wix-font-Heading-S-line-height: 1.4em;
+--wix-font-Heading-S-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-text-decoration: none;
+--wix-font-Body-L: normal normal normal 16px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-style: normal;
+--wix-font-Body-L-variant: normal;
+--wix-font-Body-L-weight: normal;
+--wix-font-Body-L-size: 16px;
+--wix-font-Body-L-line-height: 1.3em;
+--wix-font-Body-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-text-decoration: none;
+--wix-font-Body-M: normal normal normal 15px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-style: normal;
+--wix-font-Body-M-variant: normal;
+--wix-font-Body-M-weight: normal;
+--wix-font-Body-M-size: 15px;
+--wix-font-Body-M-line-height: 1.4em;
+--wix-font-Body-M-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-text-decoration: none;
+--wix-font-Body-S: normal normal normal 13px/1.4em proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-style: normal;
+--wix-font-Body-S-variant: normal;
+--wix-font-Body-S-weight: normal;
+--wix-font-Body-S-size: 13px;
+--wix-font-Body-S-line-height: 1.4em;
+--wix-font-Body-S-family: proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-text-decoration: none;
+--wix-font-Body-XS: normal normal bold 10px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-style: normal;
+--wix-font-Body-XS-variant: normal;
+--wix-font-Body-XS-weight: bold;
+--wix-font-Body-XS-size: 10px;
+--wix-font-Body-XS-line-height: 1.3em;
+--wix-font-Body-XS-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-text-decoration: none;
+--wix-font-LIGHT: normal normal normal 12px/1.4em HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-style: normal;
+--wix-font-LIGHT-variant: normal;
+--wix-font-LIGHT-weight: normal;
+--wix-font-LIGHT-size: 12px;
+--wix-font-LIGHT-line-height: 1.4em;
+--wix-font-LIGHT-family: HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-text-decoration: none;
+--wix-font-MEDIUM: normal normal normal 12px/1.4em HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-style: normal;
+--wix-font-MEDIUM-variant: normal;
+--wix-font-MEDIUM-weight: normal;
+--wix-font-MEDIUM-size: 12px;
+--wix-font-MEDIUM-line-height: 1.4em;
+--wix-font-MEDIUM-family: HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-text-decoration: none;
+--wix-font-STRONG: normal normal normal 12px/1.4em HelveticaNeueW01-65Medi;
+--wix-font-STRONG-style: normal;
+--wix-font-STRONG-variant: normal;
+--wix-font-STRONG-weight: normal;
+--wix-font-STRONG-size: 12px;
+--wix-font-STRONG-line-height: 1.4em;
+--wix-font-STRONG-family: HelveticaNeueW01-65Medi;
+--wix-font-STRONG-text-decoration: none;
+		}
+.comp-mlc7003d1 .s__42BCPU.osynCG9--forceBWTheme{--wut-main-cta-color:black}
+
+
+
+.comp-mlc7003d1 .sENhISG .seVz_Sa{padding:20px}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::before{box-shadow:5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::after{box-shadow:5px -5px 0 5px #141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::before{box-shadow:-5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::after{box-shadow:-5px 5px 0 5px #141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::before{box-shadow:-5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::after{box-shadow:-5px -5px 0 5px #141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::before{box-shadow:5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::after{box-shadow:5px 5px 0 5px #141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired .seVz_Sa,.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .seVz_Sa{padding:20px;background-color:#141414;border-color:rgba(255, 255, 255, 0.4);border-radius:0}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=right] .sJKK8v6,.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6{border-right-color:#141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=left] .sJKK8v6,.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6{border-left-color:#141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=bottom] .sJKK8v6,.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6{border-bottom-color:#141414}
+
+
+
+.comp-mlc7003d1 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=top] .sJKK8v6,.comp-mlc7003d1 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6{border-top-color:#141414}
+
+
+
+.comp-mlc7003d1 .Sxxmni{background-color:#999999}
+
+
+
+.comp-mlc7003d1 .vuYpTR{font:normal normal bold 18px/22px futura-lt-w01-book,sans-serif;color:#141414}
+
+
+
+.comp-mlc7003c {
+				--wix-direction: ltr;
+--layoutStyle: 1;
+--numberOfRows: 3;
+--sliderHeight: 572;
+--previewType: 0;
+--videoListVisibility: 1;
+--thumbnailSpacing: 30;
+--mobileChannelLayout: 3;
+--textAlignment: 2;
+--compactShowVideoListType: 1;
+--mainItemTitlePosition: 1;
+--expandedTheme: 1;
+--channelLayout: 4;
+--mainItemOverlayOpacity: 35;
+--showMediaType: 2;
+--containerMargins: 80;
+--loadMoreButtonType: 1;
+--thumbnailButtonsBehavior: 0;
+--mainActionStyleType: 1;
+--videoInfoPosition: 1;
+--navigationArrowsPosition: 1;
+--playType: 2;
+--settingsVersion: 4;
+--navigationArrowsBehavior: 0;
+--showInfoAction: 1;
+--videosInRow: 3;
+--mainItemType: 2;
+--showExpandedVideoListInfo: 1;
+--thumbnailOverlayOpacity: 40;
+--videoEndOption: 1;
+--buttonsAndLinksColor: 128,227,255;
+--buttonsAndLinksColor-rgb: 128,227,255;
+--buttonsAndLinksColor-opacity: 1;
+--backgroundColor: 20,20,20;
+--backgroundColor-rgb: 20,20,20;
+--backgroundColor-opacity: 1;
+--mobileButtonsBackgroundColor: 128,227,255;
+--mobileButtonsBackgroundColor-rgb: 128,227,255;
+--mobileButtonsBackgroundColor-opacity: 1;
+--textColor: 255,255,255;
+--textColor-rgb: 255,255,255;
+--textColor-opacity: 1;
+--mainButtonTextColor: 20,20,20;
+--mainButtonTextColor-rgb: 20,20,20;
+--mainButtonTextColor-opacity: 1;
+--thumbnailButtonsColor: 255,255,255;
+--thumbnailButtonsColor-rgb: 255,255,255;
+--thumbnailButtonsColor-opacity: 1;
+--mobileMenuBackgroundColor: 255,255,255;
+--mobileMenuBackgroundColor-rgb: 255,255,255;
+--mobileMenuBackgroundColor-opacity: 1;
+--compactMenuBackgroundColor: 20,20,20;
+--compactMenuBackgroundColor-rgb: 20,20,20;
+--compactMenuBackgroundColor-opacity: 1;
+--mobileMenuTextColor: 20,20,20;
+--mobileMenuTextColor-rgb: 20,20,20;
+--mobileMenuTextColor-opacity: 1;
+--mobileButtonsTextColor: 20,20,20;
+--mobileButtonsTextColor-rgb: 20,20,20;
+--mobileButtonsTextColor-opacity: 1;
+--mainButtonColor: 128,227,255;
+--mainButtonColor-rgb: 128,227,255;
+--mainButtonColor-opacity: 1;
+--thumbnailOverlayColor: 0,0,0,0.4;
+--thumbnailOverlayColor-rgb: 0,0,0;
+--thumbnailOverlayColor-opacity: 0.4;
+--dividersAndArrowsColor: 110,109,109;
+--dividersAndArrowsColor-rgb: 110,109,109;
+--dividersAndArrowsColor-opacity: 1;
+--emptyPlayIconEditor: 153,153,153;
+--emptyPlayIconEditor-rgb: 153,153,153;
+--emptyPlayIconEditor-opacity: 1;
+--emptyPlayIconSite: 20,20,20;
+--emptyPlayIconSite-rgb: 20,20,20;
+--emptyPlayIconSite-opacity: 1;
+--emptyPlayerBgEditor: 51,51,51;
+--emptyPlayerBgEditor-rgb: 51,51,51;
+--emptyPlayerBgEditor-opacity: 1;
+--emptyPlayerBgSite: 51,51,51;
+--emptyPlayerBgSite-rgb: 51,51,51;
+--emptyPlayerBgSite-opacity: 1;
+--compactMenuActionsColor: 20,20,20;
+--compactMenuActionsColor-rgb: 20,20,20;
+--compactMenuActionsColor-opacity: 1;
+--videoInfoFont: normal normal normal 24px/30px avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-style: normal;
+--videoInfoFont-variant: normal;
+--videoInfoFont-weight: normal;
+--videoInfoFont-size: 24px;
+--videoInfoFont-line-height: 30px;
+--videoInfoFont-family: avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-text-decoration: none;
+--textFont: normal normal normal 14px/17px futura-lt-w01-book,sans-serif;
+--textFont-style: normal;
+--textFont-variant: normal;
+--textFont-weight: normal;
+--textFont-size: 14px;
+--textFont-line-height: 17px;
+--textFont-family: futura-lt-w01-book,sans-serif;
+--textFont-text-decoration: none;
+--titleFont: normal normal bold 18px/22px futura-lt-w01-book,sans-serif;
+--titleFont-style: normal;
+--titleFont-variant: normal;
+--titleFont-weight: bold;
+--titleFont-size: 18px;
+--titleFont-line-height: 22px;
+--titleFont-family: futura-lt-w01-book,sans-serif;
+--titleFont-text-decoration: none;
+				--wix-color-1: 20,20,20;
+--wix-color-2: 51,51,51;
+--wix-color-3: 110,109,109;
+--wix-color-4: 153,153,153;
+--wix-color-5: 255,255,255;
+--wix-color-6: 32,57,64;
+--wix-color-7: 64,114,128;
+--wix-color-8: 128,227,255;
+--wix-color-9: 185,236,250;
+--wix-color-10: 192,241,255;
+--wix-color-11: 78,1,33;
+--wix-color-12: 156,3,66;
+--wix-color-13: 234,4,100;
+--wix-color-14: 241,123,172;
+--wix-color-15: 248,167,200;
+--wix-color-16: 60,7,71;
+--wix-color-17: 100,59,108;
+--wix-color-18: 137,101,144;
+--wix-color-19: 174,140,181;
+--wix-color-20: 211,178,218;
+--wix-color-21: 51,40,29;
+--wix-color-22: 102,80,59;
+--wix-color-23: 153,120,88;
+--wix-color-24: 187,167,147;
+--wix-color-25: 220,205,190;
+--wix-color-26: 20,20,20;
+--wix-color-27: 255,255,255;
+--wix-color-28: 51,51,51;
+--wix-color-29: 110,109,109;
+--wix-color-30: 153,153,153;
+--wix-color-31: 128,227,255;
+--wix-color-32: 220,205,190;
+--wix-color-33: 64,114,128;
+--wix-color-34: 187,167,147;
+--wix-color-35: 128,227,255;
+--wix-color-36: 255,255,255;
+--wix-color-37: 153,153,153;
+--wix-color-38: 128,227,255;
+--wix-color-39: 128,227,255;
+--wix-color-40: 20,20,20;
+--wix-color-41: 20,20,20;
+--wix-color-42: 128,227,255;
+--wix-color-43: 128,227,255;
+--wix-color-44: 110,109,109;
+--wix-color-45: 110,109,109;
+--wix-color-46: 20,20,20;
+--wix-color-47: 20,20,20;
+--wix-color-48: 128,227,255;
+--wix-color-49: 128,227,255;
+--wix-color-50: 128,227,255;
+--wix-color-51: 128,227,255;
+--wix-color-52: 20,20,20;
+--wix-color-53: 20,20,20;
+--wix-color-54: 110,109,109;
+--wix-color-55: 110,109,109;
+--wix-font-Title: normal normal normal 30px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-style: normal;
+--wix-font-Title-variant: normal;
+--wix-font-Title-weight: normal;
+--wix-font-Title-size: 30px;
+--wix-font-Title-line-height: 1.4em;
+--wix-font-Title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-text-decoration: none;
+--wix-font-Menu: normal normal normal 14px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-style: normal;
+--wix-font-Menu-variant: normal;
+--wix-font-Menu-weight: normal;
+--wix-font-Menu-size: 14px;
+--wix-font-Menu-line-height: 1.1em;
+--wix-font-Menu-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-text-decoration: none;
+--wix-font-Page-title: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-style: normal;
+--wix-font-Page-title-variant: normal;
+--wix-font-Page-title-weight: normal;
+--wix-font-Page-title-size: 24px;
+--wix-font-Page-title-line-height: 1.4em;
+--wix-font-Page-title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-text-decoration: none;
+--wix-font-Heading-XL: normal normal normal 60px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-style: normal;
+--wix-font-Heading-XL-variant: normal;
+--wix-font-Heading-XL-weight: normal;
+--wix-font-Heading-XL-size: 60px;
+--wix-font-Heading-XL-line-height: 1.1em;
+--wix-font-Heading-XL-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-text-decoration: none;
+--wix-font-Heading-L: normal normal normal 40px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-style: normal;
+--wix-font-Heading-L-variant: normal;
+--wix-font-Heading-L-weight: normal;
+--wix-font-Heading-L-size: 40px;
+--wix-font-Heading-L-line-height: 1.3em;
+--wix-font-Heading-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-text-decoration: none;
+--wix-font-Heading-M: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-style: normal;
+--wix-font-Heading-M-variant: normal;
+--wix-font-Heading-M-weight: normal;
+--wix-font-Heading-M-size: 24px;
+--wix-font-Heading-M-line-height: 1.4em;
+--wix-font-Heading-M-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-text-decoration: none;
+--wix-font-Heading-S: normal normal normal 17px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-style: normal;
+--wix-font-Heading-S-variant: normal;
+--wix-font-Heading-S-weight: normal;
+--wix-font-Heading-S-size: 17px;
+--wix-font-Heading-S-line-height: 1.4em;
+--wix-font-Heading-S-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-text-decoration: none;
+--wix-font-Body-L: normal normal normal 16px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-style: normal;
+--wix-font-Body-L-variant: normal;
+--wix-font-Body-L-weight: normal;
+--wix-font-Body-L-size: 16px;
+--wix-font-Body-L-line-height: 1.3em;
+--wix-font-Body-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-text-decoration: none;
+--wix-font-Body-M: normal normal normal 15px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-style: normal;
+--wix-font-Body-M-variant: normal;
+--wix-font-Body-M-weight: normal;
+--wix-font-Body-M-size: 15px;
+--wix-font-Body-M-line-height: 1.4em;
+--wix-font-Body-M-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-text-decoration: none;
+--wix-font-Body-S: normal normal normal 13px/1.4em proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-style: normal;
+--wix-font-Body-S-variant: normal;
+--wix-font-Body-S-weight: normal;
+--wix-font-Body-S-size: 13px;
+--wix-font-Body-S-line-height: 1.4em;
+--wix-font-Body-S-family: proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-text-decoration: none;
+--wix-font-Body-XS: normal normal bold 10px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-style: normal;
+--wix-font-Body-XS-variant: normal;
+--wix-font-Body-XS-weight: bold;
+--wix-font-Body-XS-size: 10px;
+--wix-font-Body-XS-line-height: 1.3em;
+--wix-font-Body-XS-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-text-decoration: none;
+--wix-font-LIGHT: normal normal normal 12px/1.4em HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-style: normal;
+--wix-font-LIGHT-variant: normal;
+--wix-font-LIGHT-weight: normal;
+--wix-font-LIGHT-size: 12px;
+--wix-font-LIGHT-line-height: 1.4em;
+--wix-font-LIGHT-family: HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-text-decoration: none;
+--wix-font-MEDIUM: normal normal normal 12px/1.4em HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-style: normal;
+--wix-font-MEDIUM-variant: normal;
+--wix-font-MEDIUM-weight: normal;
+--wix-font-MEDIUM-size: 12px;
+--wix-font-MEDIUM-line-height: 1.4em;
+--wix-font-MEDIUM-family: HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-text-decoration: none;
+--wix-font-STRONG: normal normal normal 12px/1.4em HelveticaNeueW01-65Medi;
+--wix-font-STRONG-style: normal;
+--wix-font-STRONG-variant: normal;
+--wix-font-STRONG-weight: normal;
+--wix-font-STRONG-size: 12px;
+--wix-font-STRONG-line-height: 1.4em;
+--wix-font-STRONG-family: HelveticaNeueW01-65Medi;
+--wix-font-STRONG-text-decoration: none;
+		}
+.comp-mlc7003c .s__42BCPU.osynCG9--forceBWTheme{--wut-main-cta-color:black}
+
+
+
+.comp-mlc7003c .sENhISG .seVz_Sa{padding:20px}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::before{box-shadow:5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::after{box-shadow:5px -5px 0 5px #141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::before{box-shadow:-5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::after{box-shadow:-5px 5px 0 5px #141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::before{box-shadow:-5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::after{box-shadow:-5px -5px 0 5px #141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::before{box-shadow:5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::after{box-shadow:5px 5px 0 5px #141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired .seVz_Sa,.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .seVz_Sa{padding:20px;background-color:#141414;border-color:rgba(255, 255, 255, 0.4);border-radius:0}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=right] .sJKK8v6,.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6{border-right-color:#141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=left] .sJKK8v6,.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6{border-left-color:#141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=bottom] .sJKK8v6,.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6{border-bottom-color:#141414}
+
+
+
+.comp-mlc7003c .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=top] .sJKK8v6,.comp-mlc7003c .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6{border-top-color:#141414}
+
+
+
+.comp-mlc7003c .Sxxmni{background-color:#999999}
+
+
+
+.comp-mlc7003c .vuYpTR{font:normal normal bold 18px/22px futura-lt-w01-book,sans-serif;color:#141414}
+
+
+
+.comp-mlc71ub8 {
+				--wix-direction: ltr;
+--layoutStyle: 1;
+--numberOfRows: 3;
+--sliderHeight: 572;
+--previewType: 0;
+--videoListVisibility: 1;
+--thumbnailSpacing: 30;
+--mobileChannelLayout: 3;
+--textAlignment: 2;
+--compactShowVideoListType: 1;
+--mainItemTitlePosition: 1;
+--expandedTheme: 1;
+--channelLayout: 4;
+--mainItemOverlayOpacity: 35;
+--showMediaType: 2;
+--containerMargins: 80;
+--loadMoreButtonType: 1;
+--thumbnailButtonsBehavior: 0;
+--mainActionStyleType: 1;
+--videoInfoPosition: 1;
+--navigationArrowsPosition: 1;
+--playType: 2;
+--settingsVersion: 4;
+--navigationArrowsBehavior: 0;
+--showInfoAction: 1;
+--videosInRow: 3;
+--mainItemType: 2;
+--showExpandedVideoListInfo: 1;
+--thumbnailOverlayOpacity: 40;
+--videoEndOption: 1;
+--buttonsAndLinksColor: 128,227,255;
+--buttonsAndLinksColor-rgb: 128,227,255;
+--buttonsAndLinksColor-opacity: 1;
+--backgroundColor: 20,20,20;
+--backgroundColor-rgb: 20,20,20;
+--backgroundColor-opacity: 1;
+--mobileButtonsBackgroundColor: 128,227,255;
+--mobileButtonsBackgroundColor-rgb: 128,227,255;
+--mobileButtonsBackgroundColor-opacity: 1;
+--textColor: 255,255,255;
+--textColor-rgb: 255,255,255;
+--textColor-opacity: 1;
+--mainButtonTextColor: 20,20,20;
+--mainButtonTextColor-rgb: 20,20,20;
+--mainButtonTextColor-opacity: 1;
+--thumbnailButtonsColor: 255,255,255;
+--thumbnailButtonsColor-rgb: 255,255,255;
+--thumbnailButtonsColor-opacity: 1;
+--mobileMenuBackgroundColor: 255,255,255;
+--mobileMenuBackgroundColor-rgb: 255,255,255;
+--mobileMenuBackgroundColor-opacity: 1;
+--compactMenuBackgroundColor: 20,20,20;
+--compactMenuBackgroundColor-rgb: 20,20,20;
+--compactMenuBackgroundColor-opacity: 1;
+--mobileMenuTextColor: 20,20,20;
+--mobileMenuTextColor-rgb: 20,20,20;
+--mobileMenuTextColor-opacity: 1;
+--mobileButtonsTextColor: 20,20,20;
+--mobileButtonsTextColor-rgb: 20,20,20;
+--mobileButtonsTextColor-opacity: 1;
+--mainButtonColor: 128,227,255;
+--mainButtonColor-rgb: 128,227,255;
+--mainButtonColor-opacity: 1;
+--thumbnailOverlayColor: 0,0,0,0.4;
+--thumbnailOverlayColor-rgb: 0,0,0;
+--thumbnailOverlayColor-opacity: 0.4;
+--dividersAndArrowsColor: 110,109,109;
+--dividersAndArrowsColor-rgb: 110,109,109;
+--dividersAndArrowsColor-opacity: 1;
+--emptyPlayIconEditor: 153,153,153;
+--emptyPlayIconEditor-rgb: 153,153,153;
+--emptyPlayIconEditor-opacity: 1;
+--emptyPlayIconSite: 20,20,20;
+--emptyPlayIconSite-rgb: 20,20,20;
+--emptyPlayIconSite-opacity: 1;
+--emptyPlayerBgEditor: 51,51,51;
+--emptyPlayerBgEditor-rgb: 51,51,51;
+--emptyPlayerBgEditor-opacity: 1;
+--emptyPlayerBgSite: 51,51,51;
+--emptyPlayerBgSite-rgb: 51,51,51;
+--emptyPlayerBgSite-opacity: 1;
+--compactMenuActionsColor: 20,20,20;
+--compactMenuActionsColor-rgb: 20,20,20;
+--compactMenuActionsColor-opacity: 1;
+--videoInfoFont: normal normal normal 24px/30px avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-style: normal;
+--videoInfoFont-variant: normal;
+--videoInfoFont-weight: normal;
+--videoInfoFont-size: 24px;
+--videoInfoFont-line-height: 30px;
+--videoInfoFont-family: avenir-lt-w01_35-light1475496,sans-serif;
+--videoInfoFont-text-decoration: none;
+--textFont: normal normal normal 14px/17px futura-lt-w01-book,sans-serif;
+--textFont-style: normal;
+--textFont-variant: normal;
+--textFont-weight: normal;
+--textFont-size: 14px;
+--textFont-line-height: 17px;
+--textFont-family: futura-lt-w01-book,sans-serif;
+--textFont-text-decoration: none;
+--titleFont: normal normal bold 18px/22px futura-lt-w01-book,sans-serif;
+--titleFont-style: normal;
+--titleFont-variant: normal;
+--titleFont-weight: bold;
+--titleFont-size: 18px;
+--titleFont-line-height: 22px;
+--titleFont-family: futura-lt-w01-book,sans-serif;
+--titleFont-text-decoration: none;
+				--wix-color-1: 20,20,20;
+--wix-color-2: 51,51,51;
+--wix-color-3: 110,109,109;
+--wix-color-4: 153,153,153;
+--wix-color-5: 255,255,255;
+--wix-color-6: 32,57,64;
+--wix-color-7: 64,114,128;
+--wix-color-8: 128,227,255;
+--wix-color-9: 185,236,250;
+--wix-color-10: 192,241,255;
+--wix-color-11: 78,1,33;
+--wix-color-12: 156,3,66;
+--wix-color-13: 234,4,100;
+--wix-color-14: 241,123,172;
+--wix-color-15: 248,167,200;
+--wix-color-16: 60,7,71;
+--wix-color-17: 100,59,108;
+--wix-color-18: 137,101,144;
+--wix-color-19: 174,140,181;
+--wix-color-20: 211,178,218;
+--wix-color-21: 51,40,29;
+--wix-color-22: 102,80,59;
+--wix-color-23: 153,120,88;
+--wix-color-24: 187,167,147;
+--wix-color-25: 220,205,190;
+--wix-color-26: 20,20,20;
+--wix-color-27: 255,255,255;
+--wix-color-28: 51,51,51;
+--wix-color-29: 110,109,109;
+--wix-color-30: 153,153,153;
+--wix-color-31: 128,227,255;
+--wix-color-32: 220,205,190;
+--wix-color-33: 64,114,128;
+--wix-color-34: 187,167,147;
+--wix-color-35: 128,227,255;
+--wix-color-36: 255,255,255;
+--wix-color-37: 153,153,153;
+--wix-color-38: 128,227,255;
+--wix-color-39: 128,227,255;
+--wix-color-40: 20,20,20;
+--wix-color-41: 20,20,20;
+--wix-color-42: 128,227,255;
+--wix-color-43: 128,227,255;
+--wix-color-44: 110,109,109;
+--wix-color-45: 110,109,109;
+--wix-color-46: 20,20,20;
+--wix-color-47: 20,20,20;
+--wix-color-48: 128,227,255;
+--wix-color-49: 128,227,255;
+--wix-color-50: 128,227,255;
+--wix-color-51: 128,227,255;
+--wix-color-52: 20,20,20;
+--wix-color-53: 20,20,20;
+--wix-color-54: 110,109,109;
+--wix-color-55: 110,109,109;
+--wix-font-Title: normal normal normal 30px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-style: normal;
+--wix-font-Title-variant: normal;
+--wix-font-Title-weight: normal;
+--wix-font-Title-size: 30px;
+--wix-font-Title-line-height: 1.4em;
+--wix-font-Title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Title-text-decoration: none;
+--wix-font-Menu: normal normal normal 14px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-style: normal;
+--wix-font-Menu-variant: normal;
+--wix-font-Menu-weight: normal;
+--wix-font-Menu-size: 14px;
+--wix-font-Menu-line-height: 1.1em;
+--wix-font-Menu-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Menu-text-decoration: none;
+--wix-font-Page-title: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-style: normal;
+--wix-font-Page-title-variant: normal;
+--wix-font-Page-title-weight: normal;
+--wix-font-Page-title-size: 24px;
+--wix-font-Page-title-line-height: 1.4em;
+--wix-font-Page-title-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Page-title-text-decoration: none;
+--wix-font-Heading-XL: normal normal normal 60px/1.1em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-style: normal;
+--wix-font-Heading-XL-variant: normal;
+--wix-font-Heading-XL-weight: normal;
+--wix-font-Heading-XL-size: 60px;
+--wix-font-Heading-XL-line-height: 1.1em;
+--wix-font-Heading-XL-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-XL-text-decoration: none;
+--wix-font-Heading-L: normal normal normal 40px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-style: normal;
+--wix-font-Heading-L-variant: normal;
+--wix-font-Heading-L-weight: normal;
+--wix-font-Heading-L-size: 40px;
+--wix-font-Heading-L-line-height: 1.3em;
+--wix-font-Heading-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Heading-L-text-decoration: none;
+--wix-font-Heading-M: normal normal normal 24px/1.4em avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-style: normal;
+--wix-font-Heading-M-variant: normal;
+--wix-font-Heading-M-weight: normal;
+--wix-font-Heading-M-size: 24px;
+--wix-font-Heading-M-line-height: 1.4em;
+--wix-font-Heading-M-family: avenir-lt-w01_85-heavy1475544,sans-serif;
+--wix-font-Heading-M-text-decoration: none;
+--wix-font-Heading-S: normal normal normal 17px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-style: normal;
+--wix-font-Heading-S-variant: normal;
+--wix-font-Heading-S-weight: normal;
+--wix-font-Heading-S-size: 17px;
+--wix-font-Heading-S-line-height: 1.4em;
+--wix-font-Heading-S-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Heading-S-text-decoration: none;
+--wix-font-Body-L: normal normal normal 16px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-style: normal;
+--wix-font-Body-L-variant: normal;
+--wix-font-Body-L-weight: normal;
+--wix-font-Body-L-size: 16px;
+--wix-font-Body-L-line-height: 1.3em;
+--wix-font-Body-L-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-L-text-decoration: none;
+--wix-font-Body-M: normal normal normal 15px/1.4em avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-style: normal;
+--wix-font-Body-M-variant: normal;
+--wix-font-Body-M-weight: normal;
+--wix-font-Body-M-size: 15px;
+--wix-font-Body-M-line-height: 1.4em;
+--wix-font-Body-M-family: avenir-lt-w01_35-light1475496,sans-serif;
+--wix-font-Body-M-text-decoration: none;
+--wix-font-Body-S: normal normal normal 13px/1.4em proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-style: normal;
+--wix-font-Body-S-variant: normal;
+--wix-font-Body-S-weight: normal;
+--wix-font-Body-S-size: 13px;
+--wix-font-Body-S-line-height: 1.4em;
+--wix-font-Body-S-family: proxima-n-w01-reg,sans-serif;
+--wix-font-Body-S-text-decoration: none;
+--wix-font-Body-XS: normal normal bold 10px/1.3em arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-style: normal;
+--wix-font-Body-XS-variant: normal;
+--wix-font-Body-XS-weight: bold;
+--wix-font-Body-XS-size: 10px;
+--wix-font-Body-XS-line-height: 1.3em;
+--wix-font-Body-XS-family: arial,"ｍｓ ｐゴシック","ms pgothic",돋움,dotum,helvetica,sans-serif;
+--wix-font-Body-XS-text-decoration: none;
+--wix-font-LIGHT: normal normal normal 12px/1.4em HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-style: normal;
+--wix-font-LIGHT-variant: normal;
+--wix-font-LIGHT-weight: normal;
+--wix-font-LIGHT-size: 12px;
+--wix-font-LIGHT-line-height: 1.4em;
+--wix-font-LIGHT-family: HelveticaNeueW01-45Ligh;
+--wix-font-LIGHT-text-decoration: none;
+--wix-font-MEDIUM: normal normal normal 12px/1.4em HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-style: normal;
+--wix-font-MEDIUM-variant: normal;
+--wix-font-MEDIUM-weight: normal;
+--wix-font-MEDIUM-size: 12px;
+--wix-font-MEDIUM-line-height: 1.4em;
+--wix-font-MEDIUM-family: HelveticaNeueW01-55Roma;
+--wix-font-MEDIUM-text-decoration: none;
+--wix-font-STRONG: normal normal normal 12px/1.4em HelveticaNeueW01-65Medi;
+--wix-font-STRONG-style: normal;
+--wix-font-STRONG-variant: normal;
+--wix-font-STRONG-weight: normal;
+--wix-font-STRONG-size: 12px;
+--wix-font-STRONG-line-height: 1.4em;
+--wix-font-STRONG-family: HelveticaNeueW01-65Medi;
+--wix-font-STRONG-text-decoration: none;
+		}
+.comp-mlc71ub8 .s__42BCPU.osynCG9--forceBWTheme{--wut-main-cta-color:black}
+
+
+
+.comp-mlc71ub8 .sENhISG .seVz_Sa{padding:20px}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::before{box-shadow:5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6::after{box-shadow:5px -5px 0 5px #141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::before{box-shadow:-5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6::after{box-shadow:-5px 5px 0 5px #141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::before{box-shadow:-5px -5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6::after{box-shadow:-5px -5px 0 5px #141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::before{box-shadow:5px 5px 0 6px rgba(255, 255, 255, 0.4)}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6::after{box-shadow:5px 5px 0 5px #141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired .seVz_Sa,.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .seVz_Sa{padding:20px;background-color:#141414;border-color:rgba(255, 255, 255, 0.4);border-radius:0}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=right] .sJKK8v6,.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=right] .sJKK8v6{border-right-color:#141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=left] .sJKK8v6,.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=left] .sJKK8v6{border-left-color:#141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=bottom] .sJKK8v6,.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=bottom] .sJKK8v6{border-bottom-color:#141414}
+
+
+
+.comp-mlc71ub8 .sENhISG.oRsGzMu--wired .skgUdN9[data-placement*=top] .sJKK8v6,.comp-mlc71ub8 .sENhISG.oRsGzMu--wired.sg9E_Nm .skgUdN9[data-placement*=top] .sJKK8v6{border-top-color:#141414}
+
+
+
+.comp-mlc71ub8 .Sxxmni{background-color:#999999}
+
+
+
+.comp-mlc71ub8 .vuYpTR{font:normal normal bold 18px/22px futura-lt-w01-book,sans-serif;color:#141414}
+
+
+

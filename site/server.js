@@ -124,7 +124,50 @@ function isMediaPath(filePath) {
   );
 }
 
-function resolveFile(urlPath) {
+function isMobileUA(ua) {
+  return /iPhone|iPod|Android.+Mobile|Mobile.+Android|Windows Phone|IEMobile|Opera Mini|webOS|BlackBerry/i.test(
+    ua || ''
+  );
+}
+
+function directoryIndex(candidate, mobile) {
+  if (mobile) {
+    const mobileIndex = path.join(candidate, 'index.mobile.html');
+    if (fs.existsSync(mobileIndex) && fs.statSync(mobileIndex).isFile()) {
+      return mobileIndex;
+    }
+  }
+  const index = path.join(candidate, 'index.html');
+  if (fs.existsSync(index) && fs.statSync(index).isFile()) {
+    return index;
+  }
+  return null;
+}
+
+function wixFallback(urlPath) {
+  const decoded = decodePathname(urlPath.split('?')[0]);
+  const parts = decoded.split('/').filter(Boolean);
+  if (
+    parts.length >= 4 &&
+    parts[0] === '_assets' &&
+    parts[1] === 'static.wixstatic.com' &&
+    parts[2] === 'media'
+  ) {
+    const uri = parts[3];
+    const names = ['_orig_' + uri, '_orig_' + encodePart(uri)];
+    for (const name of names) {
+      for (const root of [ROOT, ASSETS_ROOT]) {
+        const candidate = path.join(root, '_assets', 'static.wixstatic.com', 'media', name);
+        if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
+          return { file: candidate, stat: fs.statSync(candidate), directory: null };
+        }
+      }
+    }
+  }
+  return null;
+}
+
+function resolveFile(urlPath, mobile) {
   for (const parts of candidatePaths(urlPath)) {
     const roots = [ROOT];
     if (parts[0] === '__cursor' && parts[1] === 'assets') {
@@ -142,11 +185,19 @@ function resolveFile(urlPath) {
       try {
         const stat = fs.statSync(candidate);
         if (stat.isDirectory()) {
-          const index = path.join(candidate, 'index.html');
-          if (fs.existsSync(index) && fs.statSync(index).isFile()) {
+          const index = directoryIndex(candidate, mobile);
+          if (index) {
             return { file: index, stat: fs.statSync(index), directory: candidate };
           }
         } else if (stat.isFile()) {
+          if (
+            mobile &&
+            path.basename(candidate) === 'index.html' &&
+            fs.existsSync(path.join(path.dirname(candidate), 'index.mobile.html'))
+          ) {
+            const mobileIndex = path.join(path.dirname(candidate), 'index.mobile.html');
+            return { file: mobileIndex, stat: fs.statSync(mobileIndex), directory: null };
+          }
           return { file: candidate, stat, directory: null };
         }
       } catch {
@@ -154,7 +205,7 @@ function resolveFile(urlPath) {
       }
     }
   }
-  return null;
+  return wixFallback(urlPath);
 }
 
 function send(res, status, headers, body) {
@@ -176,7 +227,8 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  const resolved = resolveFile(url.pathname);
+  const mobile = isMobileUA(req.headers['user-agent']);
+  const resolved = resolveFile(url.pathname, mobile);
   if (!resolved) {
     // Published deploys keep bulky media in app storage at /__cursor/assets/.
     if (url.pathname.startsWith('/_assets/')) {
@@ -199,6 +251,7 @@ const server = http.createServer((req, res) => {
     'Content-Type': type,
     'Content-Length': resolved.stat.size,
     'Cache-Control': isMediaPath(resolved.file) ? 'public, max-age=86400' : 'no-cache',
+    Vary: 'User-Agent',
   };
 
   if (req.method === 'HEAD') {

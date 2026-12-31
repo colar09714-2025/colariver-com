@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote, quote
 import mimetypes
 import os
+import re
 
 ROOT = Path(__file__).resolve().parent / 'site'
 ASSETS_ROOT = ROOT / '__cursor' / 'assets'
@@ -48,6 +49,12 @@ def candidate_paths(url_path: str):
     return seen
 
 
+MOBILE_UA = re.compile(
+    r'iPhone|iPod|Android.+Mobile|Mobile.+Android|Windows Phone|IEMobile|Opera Mini|webOS|BlackBerry',
+    re.I,
+)
+
+
 class Handler(SimpleHTTPRequestHandler):
     extensions_map = {
         **SimpleHTTPRequestHandler.extensions_map,
@@ -67,6 +74,34 @@ class Handler(SimpleHTTPRequestHandler):
         '.jpeg%26quot': 'image/jpeg',
     }
 
+    def is_mobile(self):
+        return bool(MOBILE_UA.search(self.headers.get('User-Agent', '')))
+
+    def end_headers(self):
+        self.send_header('Vary', 'User-Agent')
+        self.send_header('Cache-Control', 'no-cache')
+        super().end_headers()
+
+    def wix_fallback(self, parts):
+        # Mobile pages request resized Wix URLs. If that crop was not copied,
+        # serve the original media file saved beside the transform folder.
+        if len(parts) >= 4 and parts[0] == '_assets' and parts[1] == 'static.wixstatic.com' and parts[2] == 'media':
+            uri = parts[3]
+            for root in (ASSETS_ROOT, ROOT):
+                candidate = root / '_assets' / 'static.wixstatic.com' / 'media' / ('_orig_' + uri)
+                if root == ROOT:
+                    candidate = ROOT / '_assets' / 'static.wixstatic.com' / 'media' / ('_orig_' + uri)
+                if candidate.is_file():
+                    return str(candidate)
+        return None
+
+    def directory_index(self, directory: Path) -> Path:
+        if self.is_mobile():
+            mobile = directory / 'index.mobile.html'
+            if mobile.exists():
+                return mobile
+        return directory / 'index.html'
+
     def translate_path(self, path):
         for parts in candidate_paths(path):
             roots = [ROOT]
@@ -81,11 +116,20 @@ class Handler(SimpleHTTPRequestHandler):
                 except ValueError:
                     continue
                 if candidate.is_dir():
-                    index = candidate / 'index.html'
+                    index = self.directory_index(candidate)
                     if index.exists():
                         return str(index)
                 if candidate.exists():
+                    if (
+                        self.is_mobile()
+                        and candidate.name == 'index.html'
+                        and (candidate.parent / 'index.mobile.html').exists()
+                    ):
+                        return str(candidate.parent / 'index.mobile.html')
                     return str(candidate)
+            fallback = self.wix_fallback(parts)
+            if fallback:
+                return fallback
             # Bulky portfolio images live in the gitignored assets folder for publish.
             if parts and parts[0] == '_assets':
                 asset_candidate = ASSETS_ROOT.joinpath(*parts)
