@@ -129,6 +129,8 @@ function resolveFile(urlPath) {
     const roots = [ROOT];
     if (parts[0] === '__cursor' && parts[1] === 'assets') {
       roots.unshift(ASSETS_ROOT);
+    } else if (parts[0] === '_assets') {
+      roots.push(ASSETS_ROOT);
     }
     for (const root of roots) {
       const lookupParts =

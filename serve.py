@@ -86,6 +86,19 @@ class Handler(SimpleHTTPRequestHandler):
                         return str(index)
                 if candidate.exists():
                     return str(candidate)
+            # Bulky portfolio images live in the gitignored assets folder for publish.
+            if parts and parts[0] == '_assets':
+                asset_candidate = ASSETS_ROOT.joinpath(*parts)
+                try:
+                    asset_candidate.resolve().relative_to(ASSETS_ROOT.resolve())
+                except ValueError:
+                    continue
+                if asset_candidate.is_dir():
+                    index = asset_candidate / 'index.html'
+                    if index.exists():
+                        return str(index)
+                if asset_candidate.exists():
+                    return str(asset_candidate)
         return super().translate_path(path)
 
     def guess_type(self, path):
