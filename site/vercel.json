@@ -1,0 +1,17 @@
+{
+  "trailingSlash": true,
+  "functions": {
+    "server.js": {
+      "includeFiles": "**"
+    },
+    "server.cjs": {
+      "includeFiles": "**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/_assets/static.wixstatic.com/:path*",
+      "destination": "/__cursor/assets/_assets/static.wixstatic.com/:path*"
+    }
+  ]
+}
