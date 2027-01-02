@@ -257,13 +257,25 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if (url.pathname === '/healthz') {
+  if (url.pathname === '/healthz' || url.pathname === '/healthz/') {
+    const list = (dir) => {
+      try {
+        return fs.readdirSync(dir).slice(0, 40);
+      } catch (err) {
+        return [String(err && err.message ? err.message : err)];
+      }
+    };
     const payload = JSON.stringify({
       root: ROOT,
       index: fs.existsSync(path.join(ROOT, 'index.html')),
       zh: fs.existsSync(path.join(ROOT, 'zh', 'index.html')),
+      server: fs.existsSync(path.join(ROOT, 'server.js')),
+      pkg: fs.existsSync(path.join(ROOT, 'package.json')),
       cwd: process.cwd(),
       dirname: __dirname,
+      rootEntries: list(ROOT),
+      cwdEntries: list(process.cwd()),
+      dirnameEntries: list(__dirname),
     });
     send(res, 200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-cache' }, payload);
     return;
