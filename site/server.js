@@ -12,7 +12,37 @@ const fs = require('fs');
 const path = require('path');
 const { URL } = require('url');
 
-const ROOT = path.resolve(__dirname);
+function detectRoot() {
+  const starts = [__dirname, process.cwd()];
+  const seen = new Set();
+  for (const start of starts) {
+    let dir = path.resolve(start);
+    for (let i = 0; i < 5; i++) {
+      if (!seen.has(dir)) {
+        seen.add(dir);
+        if (
+          fs.existsSync(path.join(dir, 'index.html')) &&
+          fs.existsSync(path.join(dir, 'zh', 'index.html'))
+        ) {
+          return dir;
+        }
+        const nested = path.join(dir, 'site');
+        if (
+          fs.existsSync(path.join(nested, 'index.html')) &&
+          fs.existsSync(path.join(nested, 'zh', 'index.html'))
+        ) {
+          return nested;
+        }
+      }
+      const parent = path.dirname(dir);
+      if (parent === dir) break;
+      dir = parent;
+    }
+  }
+  return path.resolve(__dirname);
+}
+
+const ROOT = detectRoot();
 const ASSETS_ROOT = path.join(ROOT, '__cursor', 'assets');
 const HOST = process.env.HOST || '0.0.0.0';
 const PORT = Number(process.env.PORT || 8877);
@@ -227,6 +257,18 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (url.pathname === '/healthz') {
+    const payload = JSON.stringify({
+      root: ROOT,
+      index: fs.existsSync(path.join(ROOT, 'index.html')),
+      zh: fs.existsSync(path.join(ROOT, 'zh', 'index.html')),
+      cwd: process.cwd(),
+      dirname: __dirname,
+    });
+    send(res, 200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-cache' }, payload);
+    return;
+  }
+
   const mobile = isMobileUA(req.headers['user-agent']);
   const resolved = resolveFile(url.pathname, mobile);
   if (!resolved) {
@@ -266,4 +308,5 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, HOST, () => {
   console.log(`Serving ${ROOT} at http://127.0.0.1:${PORT}/`);
+  console.log(`cwd=${process.cwd()} dirname=${__dirname} index=${fs.existsSync(path.join(ROOT, 'index.html'))}`);
 });
